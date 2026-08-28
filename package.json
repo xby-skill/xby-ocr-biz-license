@@ -1,0 +1,40 @@
+{
+  "name": "xby-ocr-biz-license",
+  "version": "1.0.0",
+  "description": "识别营业执照的统一社会信用代码、名称、法定代表人、注册资本、成立日期、经营范围、登记机关和住所地址。",
+  "keywords": [
+    "xby-ocr-biz-license",
+    "xby",
+    "ocr",
+    "biz",
+    "license",
+    "营业执照",
+    "识别",
+    "OCR"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-ocr-biz-license.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-ocr-biz-license/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
